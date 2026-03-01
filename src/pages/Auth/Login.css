@@ -1,0 +1,19 @@
+.auth-container {
+  height: 100vh;
+  background: linear-gradient(to right, #38bdf8, #f0f9ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-card h2 {
+  color: #38bdf8;
+}

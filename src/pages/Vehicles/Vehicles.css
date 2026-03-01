@@ -1,0 +1,14 @@
+.vehicle-card {
+  cursor: pointer;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.vehicle-card:hover {
+  transform: translateY(-5px);
+}
+
+.vehicle-card.selected {
+  border: 2px solid #38bdf8;
+  background-color: #f0f9ff;
+}

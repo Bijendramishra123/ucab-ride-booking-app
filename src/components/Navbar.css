@@ -1,0 +1,13 @@
+.navbar {
+  background-color: #ffffff !important;
+}
+
+.navbar-brand {
+  color: #38bdf8 !important;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.navbar .btn {
+  border-radius: 8px;
+}
